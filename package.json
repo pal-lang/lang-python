@@ -1,6 +1,6 @@
 {
   "name": "@pal-lang/lang-python",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PAL language adapter for Python, with pytest test units.",
   "license": "Apache-2.0",
   "keywords": [
@@ -62,8 +62,8 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@pal-lang/cli": "0.1.0",
-    "@pal-lang/sdk": "0.1.0",
+    "@pal-lang/cli": "0.1.1",
+    "@pal-lang/sdk": "0.1.1",
     "tree-sitter-python": "0.25.0",
     "typescript": "^7.0.2"
   }
